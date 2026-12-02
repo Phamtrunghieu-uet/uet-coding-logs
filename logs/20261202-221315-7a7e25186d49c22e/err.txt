@@ -1,0 +1,72 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-etqnlvxy\main.py", line 21, in <module>
+    uses_only(word,letters)
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-etqnlvxy\main.py", line 2, in uses_only
+    word=word.lower()
+         ^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'lower'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-ypdtgle9\main.py", line 21, in <module>
+    uses_only(word,letters)
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-ypdtgle9\main.py", line 2, in uses_only
+    word=word.lower()
+         ^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'lower'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-ekoz2iht\main.py", line 21, in <module>
+    uses_only(word,letters)
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-ekoz2iht\main.py", line 2, in uses_only
+    word=word.lower()
+         ^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'lower'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-v7hphekd\main.py", line 21, in <module>
+    uses_only(word,letters)
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-v7hphekd\main.py", line 2, in uses_only
+    word=word.lower()
+         ^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'lower'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-5ws3z7_b\main.py", line 21, in <module>
+    uses_only(word,letters)
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-5ws3z7_b\main.py", line 2, in uses_only
+    word=word.lower()
+         ^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'lower'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-kz9lzb4b\main.py", line 21, in <module>
+    uses_only(word,letters)
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-kz9lzb4b\main.py", line 2, in uses_only
+    word=word.lower()
+         ^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'lower'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-jsw8296u\main.py", line 21, in <module>
+    uses_only(word,letters)
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-jsw8296u\main.py", line 2, in uses_only
+    word=word.lower()
+         ^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'lower'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-1k_ai81z\main.py", line 21, in <module>
+    uses_only(word,letters)
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-1k_ai81z\main.py", line 2, in uses_only
+    word=word.lower()
+         ^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'lower'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-lskb2j4o\main.py", line 21, in <module>
+    uses_only(word,letters)
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-lskb2j4o\main.py", line 2, in uses_only
+    word=word.lower()
+         ^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'lower'

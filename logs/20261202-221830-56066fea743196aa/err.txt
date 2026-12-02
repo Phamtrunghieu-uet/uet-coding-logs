@@ -1,0 +1,56 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-9kdbcyv_\main.py", line 12, in <module>
+    messi(a,b)
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-9kdbcyv_\main.py", line 5, in messi
+    co==True
+    ^^
+UnboundLocalError: cannot access local variable 'co' where it is not associated with a value
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-v2x5xtvy\main.py", line 12, in <module>
+    messi(a,b)
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-v2x5xtvy\main.py", line 5, in messi
+    co==True
+    ^^
+UnboundLocalError: cannot access local variable 'co' where it is not associated with a value
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-svnpiqco\main.py", line 12, in <module>
+    messi(a,b)
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-svnpiqco\main.py", line 5, in messi
+    co==True
+    ^^
+UnboundLocalError: cannot access local variable 'co' where it is not associated with a value
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-z9o4h017\main.py", line 12, in <module>
+    messi(a,b)
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-z9o4h017\main.py", line 5, in messi
+    co==True
+    ^^
+UnboundLocalError: cannot access local variable 'co' where it is not associated with a value
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-j08octk5\main.py", line 12, in <module>
+    messi(a,b)
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-j08octk5\main.py", line 5, in messi
+    co==True
+    ^^
+UnboundLocalError: cannot access local variable 'co' where it is not associated with a value
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-3y_k74jx\main.py", line 12, in <module>
+    messi(a,b)
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-3y_k74jx\main.py", line 5, in messi
+    co==True
+    ^^
+UnboundLocalError: cannot access local variable 'co' where it is not associated with a value
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-l1b9yrt0\main.py", line 12, in <module>
+    messi(a,b)
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-l1b9yrt0\main.py", line 5, in messi
+    co==True
+    ^^
+UnboundLocalError: cannot access local variable 'co' where it is not associated with a value

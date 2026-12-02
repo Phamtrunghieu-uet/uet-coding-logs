@@ -1,0 +1,40 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-jxii9onx\main.py", line 10, in <module>
+    khoang_cach(a,b)
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-jxii9onx\main.py", line 3, in khoang_cach
+    while x>o or y>0:
+          ^
+UnboundLocalError: cannot access local variable 'x' where it is not associated with a value
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-ow7zsulp\main.py", line 10, in <module>
+    khoang_cach(a,b)
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-ow7zsulp\main.py", line 3, in khoang_cach
+    while x>o or y>0:
+          ^
+UnboundLocalError: cannot access local variable 'x' where it is not associated with a value
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-1uwsv2js\main.py", line 10, in <module>
+    khoang_cach(a,b)
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-1uwsv2js\main.py", line 3, in khoang_cach
+    while x>o or y>0:
+          ^
+UnboundLocalError: cannot access local variable 'x' where it is not associated with a value
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-t2cv5zs_\main.py", line 10, in <module>
+    khoang_cach(a,b)
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-t2cv5zs_\main.py", line 3, in khoang_cach
+    while x>o or y>0:
+          ^
+UnboundLocalError: cannot access local variable 'x' where it is not associated with a value
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-ltsz8vev\main.py", line 10, in <module>
+    khoang_cach(a,b)
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-ltsz8vev\main.py", line 3, in khoang_cach
+    while x>o or y>0:
+          ^
+UnboundLocalError: cannot access local variable 'x' where it is not associated with a value

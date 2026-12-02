@@ -1,0 +1,30 @@
+=== #1 ===
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-1_k0qheb\main.py", line 10
+    if co=True:
+       ^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #2 ===
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-p7_o2xie\main.py", line 10
+    if co=True:
+       ^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #3 ===
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-j3ljn_63\main.py", line 10
+    if co=True:
+       ^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #4 ===
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-i7qu_33p\main.py", line 10
+    if co=True:
+       ^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #5 ===
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-m5txxr8q\main.py", line 10
+    if co=True:
+       ^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #6 ===
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-_9k_07er\main.py", line 10
+    if co=True:
+       ^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
